@@ -36,50 +36,17 @@
 
 > Son proyectos privados. Aquí solo cuento qué hace cada uno.
 
-### 💰 WCost
-Programa de costos y presupuestos de obra.
-- Arma el presupuesto de una obra con sus análisis de costos unitarios (ACU).
-- Saca el listado de insumos del presupuesto.
-- Imprime los reportes de presupuesto, ACU e insumos.
-
-### 📝 IngeDOC
-Editor de documentos pensado para ingeniería.
-- Redacta documentos como en Word.
-- Suma funciones de hoja de cálculo dentro del mismo documento.
-
-### 📦 HS Almacén
-Aplicativo de almacén para obra.
-- Lleva el control de los materiales que entran y salen del almacén.
-
-### 📊 SIAF PRO
-Herramienta para monitorear el SIAF.
-- Ayuda a hacer el seguimiento de la ejecución presupuestal registrada en el SIAF.
-
-### 📄 Editor PDF
-Editor de PDF con lo necesario para el trabajo de oficina.
-- Abre, edita e imprime archivos PDF.
-- Coloca sellos y folia las hojas.
-- Trae herramientas de texto, OCR, imágenes y formas.
-
-### 🎬 WCut
-Creador de videos.
-- Arma videos a partir de proyectos que se guardan en archivos propios .wcut.
-
-### ☁️ WPandita
-Subidor masivo de videos y archivos.
-- Sube a ocho servidores de video a la vez, y retoma la subida si se corta.
-- Guarda todos los enlaces y los exporta en el formato que se necesite.
-
-### 🖥️ HS Desk
-Escritorio por modos para Windows 10 y 11.
-- Cambia al instante entre tu escritorio normal y escritorios limpios, con sus propios accesos y fondo.
-- Trae widgets de reloj, notas, tareas, calendario y música, y un dock moderno estilo Linux.
-
-### 🃏 WCards
-App para Android con diez juegos de cartas, dados, dominó y ajedrez.
-- Golpe, Póker, Blackjack, Ocho Loco, Dudo, Dominó, Casino, Ludo, Ajedrez y Solitario.
-- Se juega contra bots sin internet, entre celulares por Wi-Fi o en salas online privadas.
-- Lleva la cuenta de las apuestas, pero no cobra ni paga nada.
+| Programa | Qué es | Qué hace |
+|---|---|---|
+| 💰 **WCost** | Programa de costos y presupuestos de obra. | • Arma el presupuesto de una obra con sus análisis de costos unitarios (ACU).<br>• Saca el listado de insumos del presupuesto.<br>• Imprime los reportes de presupuesto, ACU e insumos. |
+| 📝 **IngeDOC** | Editor de documentos pensado para ingeniería. | • Redacta documentos como en Word.<br>• Suma funciones de hoja de cálculo dentro del mismo documento. |
+| 📦 **HS Almacén** | Aplicativo de almacén para obra. | • Lleva el control de los materiales que entran y salen del almacén. |
+| 📊 **SIAF PRO** | Herramienta para monitorear el SIAF. | • Ayuda a hacer el seguimiento de la ejecución presupuestal registrada en el SIAF. |
+| 📄 **Editor PDF** | Editor de PDF con lo necesario para el trabajo de oficina. | • Abre, edita e imprime archivos PDF.<br>• Coloca sellos y folia las hojas.<br>• Trae herramientas de texto, OCR, imágenes y formas. |
+| 🎬 **WCut** | Creador de videos. | • Arma videos a partir de proyectos que se guardan en archivos propios .wcut. |
+| ☁️ **WPandita** | Subidor masivo de videos y archivos. | • Sube a ocho servidores de video a la vez, y retoma la subida si se corta.<br>• Guarda todos los enlaces y los exporta en el formato que se necesite. |
+| 🖥️ **HS Desk** | Escritorio por modos para Windows 10 y 11. | • Cambia al instante entre tu escritorio normal y escritorios limpios, con sus propios accesos y fondo.<br>• Trae widgets de reloj, notas, tareas, calendario y música, y un dock moderno estilo Linux. |
+| 🃏 **WCards** | App para Android con diez juegos de cartas, dados, dominó y ajedrez. | • Golpe, Póker, Blackjack, Ocho Loco, Dudo, Dominó, Casino, Ludo, Ajedrez y Solitario.<br>• Se juega contra bots sin internet, entre celulares por Wi-Fi o en salas online privadas.<br>• Lleva la cuenta de las apuestas, pero no cobra ni paga nada. |
 
 ## 📈 Actividad
 
