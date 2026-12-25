@@ -13,6 +13,11 @@
 - 💻 Creo programas de escritorio para el trabajo diario de una obra, y también apps móviles.
 - 📐 Aprendiendo análisis estructural con ETABS y Robot Structural.
 
+## 🧰 Habilidades
+
+- 🌐 Creador y diseñador de páginas web.
+- 🧮 Conocimientos en PowerCost y Delphin Express, para costos y presupuestos de obra.
+
 ## 🛠️ Tecnologías
 
 <p>
@@ -31,17 +36,50 @@
 
 > Son proyectos privados. Aquí solo cuento qué hace cada uno.
 
-| Programa | Qué hace |
-|---|---|
-| 💰 **WCost** | Costos y presupuestos de obra: análisis de precios unitarios, insumos y reportes. |
-| 📝 **IngeDOC** | Editor de documentos tipo Word, con algo de hoja de cálculo. |
-| 📦 **HS Almacén** | Control de almacén: entradas, salidas y stock de materiales. |
-| 📊 **SIAF PRO** | Monitoreo de la ejecución presupuestal en el SIAF. |
-| 📄 **Editor PDF** | Abre, edita e imprime PDF, con sellos y foliado. |
-| 🎬 **WCut** | Creador de videos. |
-| ☁️ **WPandita** | Sube archivos a servidores públicos de video. |
-| 🖥️ **HS Desk** | Programa de escritorio de la línea HS. |
-| 🃏 **WCards** | App móvil para jugar cartas, dados, dominó y ajedrez con amigos, contra bots, por Wi-Fi u online. |
+### 💰 WCost
+Programa de costos y presupuestos de obra.
+- Arma el presupuesto de una obra con sus análisis de costos unitarios (ACU).
+- Saca el listado de insumos del presupuesto.
+- Imprime los reportes de presupuesto, ACU e insumos.
+
+### 📝 IngeDOC
+Editor de documentos pensado para ingeniería.
+- Redacta documentos como en Word.
+- Suma funciones de hoja de cálculo dentro del mismo documento.
+
+### 📦 HS Almacén
+Aplicativo de almacén para obra.
+- Lleva el control de los materiales que entran y salen del almacén.
+
+### 📊 SIAF PRO
+Herramienta para monitorear el SIAF.
+- Ayuda a hacer el seguimiento de la ejecución presupuestal registrada en el SIAF.
+
+### 📄 Editor PDF
+Editor de PDF con lo necesario para el trabajo de oficina.
+- Abre, edita e imprime archivos PDF.
+- Coloca sellos y folia las hojas.
+- Trae herramientas de texto, OCR, imágenes y formas.
+
+### 🎬 WCut
+Creador de videos.
+- Arma videos a partir de proyectos que se guardan en archivos propios .wcut.
+
+### ☁️ WPandita
+Subidor masivo de videos y archivos.
+- Sube a ocho servidores de video a la vez, y retoma la subida si se corta.
+- Guarda todos los enlaces y los exporta en el formato que se necesite.
+
+### 🖥️ HS Desk
+Escritorio por modos para Windows 10 y 11.
+- Cambia al instante entre tu escritorio normal y escritorios limpios, con sus propios accesos y fondo.
+- Trae widgets de reloj, notas, tareas, calendario y música, y un dock moderno estilo Linux.
+
+### 🃏 WCards
+App para Android con diez juegos de cartas, dados, dominó y ajedrez.
+- Golpe, Póker, Blackjack, Ocho Loco, Dudo, Dominó, Casino, Ludo, Ajedrez y Solitario.
+- Se juega contra bots sin internet, entre celulares por Wi-Fi o en salas online privadas.
+- Lleva la cuenta de las apuestas, pero no cobra ni paga nada.
 
 ## 📈 Actividad
 
