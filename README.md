@@ -43,7 +43,6 @@
 | ☁️ **WPandita** | Sube archivos a servidores públicos de video. |
 | 🖥️ **HS Desk** | Programa de escritorio de la línea HS. |
 | 🃏 **WCards** | App móvil para jugar cartas, dados, dominó y ajedrez con amigos, contra bots, por Wi-Fi u online. |
-| 🎓 **ClasesPeru PRO** | Theme de WordPress para promocionar clases y tutorías en el Perú. |
 
 ## 📈 Actividad
 
