@@ -11,7 +11,6 @@
 - 🎓 Ingeniería Civil, Universidad Nacional de San Agustín de Arequipa.
 - 🏗️ Trabajo en obras públicas en el Perú: costos, presupuestos, valorizaciones y documentos de obra.
 - 💻 Creo programas de escritorio para el trabajo diario de una obra, y también apps móviles.
-- 🦀 Ahora estoy pasando partes de mis programas de Python a Rust.
 - 📐 Aprendiendo análisis estructural con ETABS y Robot Structural.
 
 ## 🛠️ Tecnologías
